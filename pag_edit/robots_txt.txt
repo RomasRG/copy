@@ -1,0 +1,49 @@
+# Robot 1
+id = 1
+name = "Titan Crusher"
+category = "Heavyweight"
+weight = "120kg"
+year = "2024"
+description = "A durable combat robot with crushing weapons."
+features = ["Hydraulic crusher, reinforced armor, titanium frame"]
+achievements = ["2024 Arena Champion"]
+
+# Robot 2
+id = 2
+name = "Volt Reaper"
+category = "Middleweight"
+weight = "85kg"
+year = "2025"
+description = "Fast attack robot specialized in electric spinning blades."
+features = ["Dual spinners, shock protection, agile movement"]
+achievements = ["Best Design Award 2025"]
+
+# Robot 3
+id = 4
+name = "Impenetrável"
+category = "Middleweight"
+weight = "1 ton"
+year = "2070"
+description = "Fast attack robot specialized in electric spinning blades."
+features = ["Dual spinners, shock protection, agile movement"]
+achievements = ["Deus robô"]
+
+# Robot 4
+id = 7
+name = "Penetrável"
+category = "Middleweight"
+weight = "7 ton"
+year = "2080"
+description = "Fast attack robot specialized in electric spinning blades."
+features = ["Dual spinners, shock protection, agile movement"]
+achievements = ["Deus robô"]
+
+# Robot 5
+id = 9
+name = "Ogro"
+category = "Middleweight"
+weight = "12 ton"
+year = "2010"
+description = "Muito bom"
+features = ["Dual spinners, shock protection, agile movement"]
+achievements = ["Modelo do ano"]

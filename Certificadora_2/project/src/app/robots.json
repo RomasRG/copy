@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "Titan Crusher",
+        "category": "Heavyweight",
+        "weight": "120kg",
+        "year": "2024",
+        "description": "A durable combat robot with crushing weapons.",
+        "features": [
+            "\"Hydraulic crusher",
+            "reinforced armor",
+            "titanium frame\""
+        ],
+        "achievements": [
+            "\"2024 Arena Champion\""
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Volt Reaper",
+        "category": "Middleweight",
+        "weight": "85kg",
+        "year": "2025",
+        "description": "Fast attack robot specialized in electric spinning blades.",
+        "features": [
+            "\"Dual spinners",
+            "shock protection",
+            "agile movement\""
+        ],
+        "achievements": [
+            "\"Best Design Award 2025\""
+        ]
+    },
+    {
+        "id": 4,
+        "name": "Impenetrável",
+        "category": "Middleweight",
+        "weight": "1 ton",
+        "year": "2070",
+        "description": "Fast attack robot specialized in electric spinning blades.",
+        "features": [
+            "\"Dual spinners",
+            "shock protection",
+            "agile movement\""
+        ],
+        "achievements": [
+            "\"Deus robô\""
+        ]
+    }
+]

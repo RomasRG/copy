@@ -1,0 +1,40 @@
+# =========================
+# Dependências do Projeto
+# =========================
+# Ignora a pasta pesada onde ficam o React, Tailwind, Next, Nodemailer, etc.
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Variáveis Secretas e Ambiente
+# =========================
+.env
+.env*.local
+
+# =========================
+# Next.js (Build e Cache)
+# =========================
+# Código compilado pelo servidor e caches locais
+.next/
+out/
+build/
+.vercel/
+
+# =========================
+# Tipagem e Cobertura de Testes
+# =========================
+coverage/
+*.tsbuildinfo
+
+# =========================
+# Arquivos de Sistema Operacional e Editores
+# =========================
+# Caches do Windows/Mac e configurações locais do VS Code
+.DS_Store
+*.pem
+Thumbs.db
+.vscode/
+.idea/
